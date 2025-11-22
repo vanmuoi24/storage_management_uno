@@ -1,0 +1,1268 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\myappmobile\\myappmobile\\myappmobile.csproj": {}
+  },
+  "projects": {
+    "D:\\myappmobile\\myappmobile\\myappmobile.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\myappmobile\\myappmobile\\myappmobile.csproj",
+        "projectName": "myappmobile",
+        "projectPath": "D:\\myappmobile\\myappmobile\\myappmobile.csproj",
+        "packagesPath": "C:\\Users\\muoi\\.nuget\\packages\\",
+        "outputPath": "D:\\myappmobile\\myappmobile\\obj\\",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\muoi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-android",
+          "net9.0-browserwasm",
+          "net9.0-desktop",
+          "net9.0-ios",
+          "net9.0-windows10.0.26100"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-android35.0": {
+            "targetAlias": "net9.0-android",
+            "projectReferences": {}
+          },
+          "net9.0-browserwasm1.0": {
+            "targetAlias": "net9.0-browserwasm",
+            "projectReferences": {}
+          },
+          "net9.0-desktop1.0": {
+            "targetAlias": "net9.0-desktop",
+            "projectReferences": {}
+          },
+          "net9.0-ios26.0": {
+            "targetAlias": "net9.0-ios",
+            "projectReferences": {}
+          },
+          "net9.0-windows10.0.26100": {
+            "targetAlias": "net9.0-windows10.0.26100",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "noWarn": [
+            "NU1507"
+          ],
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net9.0-android35.0": {
+          "targetAlias": "net9.0-android",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Skottie": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Views.Uno.WinUI": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Dsp.Tasks": {
+              "target": "Package",
+              "version": "[1.4.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Core.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Hosting.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.Kiota": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Localization.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.Messaging": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Http": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Refit": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Fonts.OpenSans": {
+              "target": "Package",
+              "version": "[2.8.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Material.WinUI": {
+              "target": "Package",
+              "version": "[6.0.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Resizetizer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.12.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Sdk.Extras": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Settings.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI.Material": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.Adapter.Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.App.Mcp": {
+              "target": "Package",
+              "version": "[1.0.8, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.HotDesign": {
+              "target": "Package",
+              "version": "[1.17.224, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.DevServer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Graphics2DSK": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Lottie": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.Android": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.Activity": {
+              "target": "Package",
+              "version": "[1.10.1.2, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.AppCompat": {
+              "target": "Package",
+              "version": "[1.7.0.7, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.Browser": {
+              "target": "Package",
+              "version": "[1.8.0.10, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.Core.SplashScreen": {
+              "target": "Package",
+              "version": "[1.0.1.14, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.Legacy.Support.V4": {
+              "target": "Package",
+              "version": "[1.0.0.23, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.RecyclerView": {
+              "target": "Package",
+              "version": "[1.4.0.2, )",
+              "autoReferenced": true
+            },
+            "Xamarin.AndroidX.SwipeRefreshLayout": {
+              "target": "Package",
+              "version": "[1.1.0.28, )",
+              "autoReferenced": true
+            },
+            "Xamarin.Google.Android.Material": {
+              "target": "Package",
+              "version": "[1.12.0.4, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.Android": {
+              "privateAssets": "all"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        },
+        "net9.0-browserwasm1.0": {
+          "targetAlias": "net9.0-browserwasm",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.0, )",
+              "autoReferenced": true
+            },
+            "Microsoft.Windows.Compatibility": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Skottie": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Views.Uno.WinUI": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Dsp.Tasks": {
+              "target": "Package",
+              "version": "[1.4.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Core.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Hosting.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.Kiota": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Localization.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WebAssembly.Console": {
+              "target": "Package",
+              "version": "[1.7.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.Messaging": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Http": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Refit": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Fonts.OpenSans": {
+              "target": "Package",
+              "version": "[2.8.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Material.WinUI": {
+              "target": "Package",
+              "version": "[6.0.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Resizetizer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.12.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Sdk.Extras": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Settings.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI.Material": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.Adapter.Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.App.Mcp": {
+              "target": "Package",
+              "version": "[1.0.8, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.HotDesign": {
+              "target": "Package",
+              "version": "[1.17.224, )",
+              "autoReferenced": true
+            },
+            "Uno.Wasm.Bootstrap": {
+              "target": "Package",
+              "version": "[9.0.23, )",
+              "autoReferenced": true
+            },
+            "Uno.Wasm.Bootstrap.DevServer": {
+              "target": "Package",
+              "version": "[9.0.23, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.DevServer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Graphics2DSK": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Lottie": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.WebAssembly.Browser": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.WebAssembly": {
+              "include": "None",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        },
+        "net9.0-desktop1.0": {
+          "targetAlias": "net9.0-desktop",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Skottie": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Views.Uno.WinUI": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Dsp.Tasks": {
+              "target": "Package",
+              "version": "[1.4.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Core.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Hosting.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.Kiota": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Localization.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.Messaging": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Http": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Refit": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Fonts.OpenSans": {
+              "target": "Package",
+              "version": "[2.8.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Material.WinUI": {
+              "target": "Package",
+              "version": "[6.0.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Resizetizer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.12.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Sdk.Extras": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Settings.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI.Material": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.Adapter.Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.App.Mcp": {
+              "target": "Package",
+              "version": "[1.0.8, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.HotDesign": {
+              "target": "Package",
+              "version": "[1.17.224, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.DevServer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Graphics2DSK": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Lottie": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.Linux.FrameBuffer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.MacOS": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.Win32": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.Wpf": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.X11": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        },
+        "net9.0-ios26.0": {
+          "targetAlias": "net9.0-ios",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Skottie": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "SkiaSharp.Views.Uno.WinUI": {
+              "target": "Package",
+              "version": "[3.119.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Dsp.Tasks": {
+              "target": "Package",
+              "version": "[1.4.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Core.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Hosting.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.Kiota": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Localization.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.OSLog": {
+              "target": "Package",
+              "version": "[1.7.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.Messaging": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Http": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Refit": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Fonts.OpenSans": {
+              "target": "Package",
+              "version": "[2.8.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Material.WinUI": {
+              "target": "Package",
+              "version": "[6.0.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Resizetizer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.12.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Sdk.Extras": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Settings.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI.Material": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.Adapter.Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.App.Mcp": {
+              "target": "Package",
+              "version": "[1.0.8, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.HotDesign": {
+              "target": "Package",
+              "version": "[1.17.224, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.DevServer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Graphics2DSK": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Lottie": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Runtime.Skia.AppleUIKit": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.iOS": {
+              "privateAssets": "all"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        },
+        "net9.0-windows10.0.26100": {
+          "targetAlias": "net9.0-windows10.0.26100",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.11, )",
+              "autoReferenced": true
+            },
+            "Microsoft.Windows.SDK.BuildTools": {
+              "target": "Package",
+              "version": "[10.0.26100.6901, )",
+              "autoReferenced": true
+            },
+            "Microsoft.WindowsAppSDK": {
+              "target": "Package",
+              "version": "[1.7.250909003, )",
+              "autoReferenced": true
+            },
+            "Uno.Core.Extensions.Logging.Singleton": {
+              "target": "Package",
+              "version": "[4.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Dsp.Tasks": {
+              "target": "Package",
+              "version": "[1.4.0, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Core.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Hosting.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.Kiota": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Http.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Localization.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Logging.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Navigation.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.Messaging": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Reactive.WinUI": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Http": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Extensions.Serialization.Refit": {
+              "target": "Package",
+              "version": "[7.0.4, )",
+              "autoReferenced": true
+            },
+            "Uno.Material.WinUI": {
+              "target": "Package",
+              "version": "[6.0.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Resizetizer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.12.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Sdk.Extras": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.1.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Settings.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.7.1, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.Toolkit.WinUI.Material": {
+              "target": "Package",
+              "version": "[8.3.2, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.Adapter.Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.App.Mcp": {
+              "target": "Package",
+              "version": "[1.0.8, )",
+              "autoReferenced": true
+            },
+            "Uno.UI.HotDesign": {
+              "target": "Package",
+              "version": "[1.17.224, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.DevServer": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            },
+            "Uno.WinUI.Graphics2DSK": {
+              "target": "Package",
+              "version": "[6.4.133, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-arm64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x86",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.win-arm64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.win-x64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.win-x86",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.Windows.SDK.NET.Ref",
+              "version": "[10.0.26100.57, 10.0.26100.57]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-arm64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+              "version": "[9.0.11, 9.0.11]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x86",
+              "version": "[9.0.11, 9.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.Windows.SDK.NET.Ref.Windows": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "android-arm64": {
+          "#import": []
+        },
+        "android-x64": {
+          "#import": []
+        },
+        "browser-wasm": {
+          "#import": []
+        },
+        "iossimulator-x64": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

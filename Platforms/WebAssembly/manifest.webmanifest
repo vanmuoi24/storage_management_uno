@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "myappmobile",
+  "display": "standalone",
+  "name": "myappmobile",
+  "short_name": "myappmobile",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
